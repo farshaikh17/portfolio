@@ -8,7 +8,7 @@ const scenarios = [
 export const playbook = `
 <section id="playbook" class="section lab">
   <div class="lab-intro">
-    <p class="eyebrow">Interaction design · HighLevel</p>
+    <p class="tag">Try it</p>
     <h2>One booking, three outcomes.</h2>
     <p>A repeat customer can have several appointments. Try an event on this fictional booking to see how its schedule and messages should change.</p>
     <details><summary>Behind the design</summary><p>I keep the booking reference fixed while the date, stage and messages change together. That makes the effect of each action visible in one place. The controls work by touch or keyboard, and the layout adapts to a narrow screen.</p></details>
